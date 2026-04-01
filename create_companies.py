@@ -4,16 +4,26 @@ from openpyxl.styles import Font, PatternFill
 
 # Your 10 companies
 COMPANIES = [
-    "IPL Biologicals Limited",
-    "PROHED",
-    "Oxper",
-    "Partnr",
-    "Arata",
-    "Eucloid Data Solutions",
-    "Hindustan Wellness",
-    "CareCone Australia",
-    "Amantya Technologies",
-    "LCI Group"
+   "Nomadz Digital and Innovation", 
+   "Ultraconfidentiel",
+   "British Asian Trust",
+   "GrowthJockey",
+   "ViralOps",
+   "The BIM Engineers",
+   "StarZen",
+   "Brand Street Integrated Consultancy Network",
+   "Namaste India Foods",
+   "Kindly (YC W22)",
+   "Zfunds",
+   "Spaxads Digital Media Pvt Ltd.",
+   "Spiceworks Ziff Davis",
+   "GobbleCube",
+   "Prozo",
+   "LIVXS",
+   "Sloan",
+   "Savills India",
+   "Samsung C&T India Pvt. Ltd",
+   "Ethara AI"
 ]
 
 # Create workbook
